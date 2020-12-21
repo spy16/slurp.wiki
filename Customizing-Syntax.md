@@ -48,8 +48,8 @@ Characters use `rune` or `uint8` Go representation and can be written in 3 ways:
 - **Symbols:** Symbols can be used to name a value and can contain any Unicode symbol.
 - **Lists:** Lists are zero or more forms contained within parentheses. (e.g., `(1 2 3)`, `(1 :hello ())`).
 - **Vectors:** Vectors are ordered collections of forms contained within brackets. (e.g., `[:foo 42 "hello" name]`)
-- **Maps:**  [ under development ... ]
-- **Sets:**  [ under development ... ]
+- **Maps:**  [ ⚙️ under development ... ]
+- **Sets:**  [ ⚙️ under development ... ]
 
 ## Custom Evaluation
 
