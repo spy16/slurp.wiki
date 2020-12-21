@@ -89,7 +89,7 @@ Configuring a banner is as easy as configuring a prompt:  just pass the relevant
 const banner = `Welcome to Slurp!
 
 GoDoc:     https://pkg.go.dev/github.com/spy16/slurp
-Tutorial:  
+Tutorial:  https://github.com/spy16/slurp/wiki/Getting-Started
 `
 
 func main() {
@@ -112,5 +112,7 @@ Note that most Slurp constructors accept option types.  Options can be passed in
 
 This concludes the introductory tutorial.  From here, there are several things you might want to do:
 
-- Export Go values the interpreter (see:  [Working with Env]())
-- Write Slurp functions in Go (see:  [Native Functions]())
+- [Export Go values to the interpreter]()
+- [Export Go functions to the interpreter]()
+- [Learn more about the interpreter]()
+- [Learn about the environment]() (slightly more advanced)
