@@ -53,4 +53,15 @@ Characters use `rune` or `uint8` Go representation and can be written in 3 ways:
 
 ## Custom Evaluation
 
-// TODO
+Slurp uses [`core.Env`](https://pkg.go.dev/github.com/spy16/slurp/core#Env) as the stateful environment for evaluating
+forms.  Evaluation happens in two steps:
+
+1.  A form is first analyzed using a [`core.Analyzer`](https://pkg.go.dev/github.com/spy16/slurp/core#Analyzer) to produce an _expression_ (i.e., _syntactical analysis_).
+1.  An expression (i.e. [`core.Expr`](https://pkg.go.dev/github.com/spy16/slurp/core#Expr)) is _evaluated_ against an env.
+
+
+Note that the exact evaluation logic depends on the underlying implementation of `core.Expr`; `VectorExpr` behaves differently than `ConstExpr`, for example.
+
+Users are free to provide custom implementations of `Analyzer`, which maps forms to expressions, as well as custom expressions.  In this way, users can support additional features and fine-tune runtime performance.
+
+Slurp provides a builtin Analyzer that supports all builtin forms and performs macro expansion.  It should be suitable for most applications.
