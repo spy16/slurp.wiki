@@ -112,7 +112,6 @@ Note that most Slurp constructors accept option types.  Options can be passed in
 
 This concludes the introductory tutorial.  From here, there are several things you might want to do:
 
-- [Export Go values to the interpreter]()
-- [Export Go functions to the interpreter]()
-- [Learn more about the interpreter]()
-- [Learn about the environment]() (slightly more advanced)
+- [Export Go values and functions to the interpreter](https://github.com/spy16/slurp/wiki/Binding-Values-to-the-Environment)
+- [Learn more about the interpreter]() [TODO]
+- [Learn about the environment]() (slightly more advanced) [TODO]
