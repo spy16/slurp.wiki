@@ -12,9 +12,9 @@ Parsing is the responsibility of [`reader.Reader`](https://pkg.go.dev/github.com
 
 Slurp's reader is inspired by Clojure reader and uses a _read table_ to map _delimiters_ such as `(` or `;` onto _reader macros_, which parse a specific type of form (here: `list` and `comment`, respectively).
 
-`Reader` can be extended to add new syntactical features by using [`SetMacro`](https://pkg.go.dev/github.com/spy16/slurp/reader#Reader.SetMacro) add a `reader.Macro` to the read table, or override an existing one.
+`Reader` can be extended to add new syntactical features by using [`SetMacro`](https://pkg.go.dev/github.com/spy16/slurp/reader#Reader.SetMacro) to add a `reader.Macro` to the read table, or override an existing one.
 
-> **N.B.:**  Reader macros are not the "lisp macros" you may have heard about.  The terminology is admittedly confusing, but has been adopte by Slurp to remain consistent with Clojure and the larger lisp ecosystem.
+> **N.B.:**  Reader macros are not the "lisp macros" you may have heard about.  The terminology is admittedly confusing, but has been adopted by Slurp to remain consistent with Clojure and the larger lisp ecosystem.
 
 Reader macros come in two flavors:
 
